@@ -1,4 +1,4 @@
-# OmniX Protocol
+# OmniX-LI 
 
 **Primary Author & Creator:** Elpi Bello  
 **Role:** Creator / Protocol Architect  
